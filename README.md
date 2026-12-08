@@ -14,7 +14,7 @@ React, Vite and Tailwind. Run `npm ci`, then `npm run dev`. Production checks ar
 - `src/components/Objective.tsx`, `Problem.tsx`, `Contact.tsx`: supporting section headings and layouts.
 - `src/index.css`: responsive visual system. Design decisions are recorded in `DESIGN.md`.
 
-Devices retain the supplied range: PVC RM139, Card RM49, Wall RM139, Acrylic RM189 and LED RM289. PVC is marked available; the remaining devices are coming soon. Only available devices open the enquiry form. Product illustrations are labelled; their QR symbols are decorative.
+Devices retain the supplied range: PVC RM189, Card RM49, Wall RM139, Acrylic RM189 and LED RM289. PVC is marked available; the remaining devices are coming soon. Only available devices open the enquiry form. Product illustrations are labelled; their QR symbols are decorative.
 
 Starter RM1,390 and Plus RM2,390 are planned packages, with proposed prices and specifications subject to confirmation. The site does not promise completed software, verified payment announcements or guaranteed review ratings.
 
