@@ -128,7 +128,7 @@ export const siteContent = {
     {
       id: "pvc",
       name: "PVC NFC",
-      price: 139,
+      price: 189,
       status: "available",
       badge: "Value for Money",
       description:
@@ -141,7 +141,7 @@ export const siteContent = {
     {
       id: "card",
       name: "Card NFC",
-      price: 49,
+      price: 89,
       status: "comingSoon",
       badge: "Accessible Add-On",
       description:
@@ -154,7 +154,7 @@ export const siteContent = {
     {
       id: "wall",
       name: "Wall NFC",
-      price: 139,
+      price: 189,
       status: "comingSoon",
       badge: "Waterproof",
       description:
@@ -167,7 +167,7 @@ export const siteContent = {
     {
       id: "acrylic",
       name: "Acrylic NFC",
-      price: 189,
+      price: 239,
       status: "comingSoon",
       badge: "Premium",
       description:
